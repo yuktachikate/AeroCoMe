@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AeroCoMe: Uncertainty-Aware ViT Acceleration for Risk-Aware 4D Perception & Planning
 
 A unified, uncertainty-aware perception and planning framework for aerial vehicles — from delivery drones to high-altitude surveillance platforms.
@@ -267,3 +268,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 For questions or issues, please open an issue on the repository.
 
+=======
+# AeroCoMe
+Uncertainty-Aware ViT Acceleration for Risk-Aware 4D Perception &amp; Planning
+>>>>>>> c013f639e0205bcc1c870dc820153936cec0342b
